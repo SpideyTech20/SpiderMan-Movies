@@ -42,11 +42,14 @@ async function fetchMovies() {
 
                     <div class="flip-card-back">
 
-                        <h2>${movie["#TITLE"]}</h2>
-
+                        <h2>${movie["#TITLE"]}</h2> 
+                        
                         <p><strong>Year:</strong> ${movie["#YEAR"]}</p>
-
                         <p><strong>IMDb ID:</strong> ${movie["#IMDB_ID"]}</p>
+                        <p><strong>rank:</strong> ${movie["#RANK"]}</p>
+                        <p><strong>Actors:</strong> ${movie["#ACTORS"]}</p>
+                        <p><strong>aka:</strong> ${movie["AKA"]}</p 
+                        
 
                     </div>
 
